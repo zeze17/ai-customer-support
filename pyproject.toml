@@ -1,0 +1,21 @@
+[project]
+name = "ai-customer-support"
+version = "0.1.0"
+description = "AI agent that watches a Gmail inbox, classifies each email, and answers it from a knowledge base or escalates it to a human."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+    "google-api-python-client>=2.202.0",
+    "google-auth>=2.63.1",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-ai-slim[anthropic]>=2.77.0",
+    "pydantic-settings>=2.16.3",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "google-auth-oauthlib>=1.5.0",
+    "ipykernel>=7.4.0",
+]
